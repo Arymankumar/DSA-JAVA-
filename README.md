@@ -29,6 +29,7 @@
 | [0079-word-search](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0088-merge-sorted-array) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0169-majority-element) |
@@ -66,6 +67,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0053-maximum-subarray) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0191-number-of-1-bits) |
 ## Two Pointers
@@ -292,6 +294,7 @@
 | [0096-unique-binary-search-trees](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0096-unique-binary-search-trees) |
 | [0099-recover-binary-search-tree](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0100-same-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -311,6 +314,7 @@
 | [0096-unique-binary-search-trees](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0096-unique-binary-search-trees) |
 | [0099-recover-binary-search-tree](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0100-same-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Combinatorics
 |  |
 | ------- |
@@ -337,6 +341,7 @@
 | [0095-unique-binary-search-trees-ii](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0096-unique-binary-search-trees) |
 | [0099-recover-binary-search-tree](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0099-recover-binary-search-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Quicksort
 |  |
 | ------- |
