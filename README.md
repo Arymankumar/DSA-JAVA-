@@ -167,6 +167,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Arymankumar/DSA-JAVA-/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Arymankumar/DSA-JAVA-/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1768-merge-strings-alternately](https://github.com/Arymankumar/DSA-JAVA-/tree/master/1768-merge-strings-alternately) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Arymankumar/DSA-JAVA-/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Arymankumar/DSA-JAVA-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2942-find-words-containing-character](https://github.com/Arymankumar/DSA-JAVA-/tree/master/2942-find-words-containing-character) |
 ## Greedy
@@ -258,6 +259,7 @@
 | [0054-spiral-matrix](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0067-add-binary) |
 | [0415-add-strings](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0415-add-strings) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Arymankumar/DSA-JAVA-/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2352-equal-row-and-column-pairs](https://github.com/Arymankumar/DSA-JAVA-/tree/master/2352-equal-row-and-column-pairs) |
 ## Backtracking
 |  |
@@ -285,6 +287,7 @@
 | [0071-simplify-path](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Arymankumar/DSA-JAVA-/tree/master/0094-binary-tree-inorder-traversal) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Arymankumar/DSA-JAVA-/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/Arymankumar/DSA-JAVA-/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## String Matching
 |  |
 | ------- |
